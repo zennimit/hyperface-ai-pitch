@@ -132,11 +132,70 @@
     }
     .main-content {
       margin-left: 0;
-      padding: 32px 24px 80px;
+      padding: 32px 20px 80px;
     }
     .menu-toggle {
       display: flex;
     }
+
+    /* Header */
+    .doc-header h1 { font-size: 24px; }
+    .doc-header .subtitle { font-size: 14px; }
+    .doc-meta { display: flex; flex-direction: column; gap: 4px; }
+    .doc-meta span { margin-right: 0; }
+
+    /* Section headings */
+    h2 { font-size: 20px; }
+    h3 { font-size: 16px; }
+
+    /* Lifecycle cards — stack vertically */
+    .lifecycle { flex-direction: column; gap: 12px; }
+
+    /* Vertical cards — single column */
+    .vert-grid { grid-template-columns: 1fr; }
+
+    /* Model grid — single column */
+    .model-grid { grid-template-columns: 1fr; }
+
+    /* Revenue bars */
+    .rev-bar { flex-direction: column; align-items: flex-start; gap: 4px; font-size: 13px; }
+    .rev-bar .rev-amt { margin-left: 0; }
+
+    /* Flywheel steps — wrap */
+    .flywheel-steps { flex-wrap: wrap; gap: 8px; }
+    .flywheel-step { min-width: 80px; flex: 1 1 40%; }
+    .flywheel-arrow { display: none; }
+
+    /* Flow diagram */
+    .flow { flex-direction: column; gap: 8px; }
+    .flow-arrow { transform: rotate(90deg); padding: 0; }
+
+    /* Tables — horizontal scroll */
+    .comp-table, .vertical-table { display: block; overflow-x: auto; white-space: nowrap; font-size: 12px; }
+
+    /* SVG visuals — full width */
+    .visual-body svg { width: 100%; height: auto; }
+
+    /* Stat row */
+    .stat-row { flex-direction: column; gap: 12px; }
+
+    /* Expert cards */
+    .expert-cards { flex-direction: column; }
+
+    /* Ask grid */
+    .ask-grid { grid-template-columns: 1fr; }
+
+    /* Bar chart */
+    .bar-chart { gap: 16px; height: 150px; }
+    .bar-val { font-size: 13px; }
+    .bar-label { font-size: 10px; }
+
+    /* Callouts */
+    .callout { padding: 16px; font-size: 14px; }
+
+    /* Visuals container */
+    .visual { margin: 20px -20px; border-radius: 0; border-left: none; border-right: none; }
+    .visual-body { padding: 16px; }
   }
 
   /* Header / Title block */
